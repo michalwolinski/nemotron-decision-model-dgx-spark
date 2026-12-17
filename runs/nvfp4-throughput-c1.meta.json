@@ -1,0 +1,8 @@
+{
+ "layout": "throughput",
+ "concurrency": 1,
+ "tickets": 1000,
+ "wall_s": 57.543,
+ "tickets_per_s": 17.38,
+ "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+}

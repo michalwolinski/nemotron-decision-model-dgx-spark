@@ -1,0 +1,50 @@
+{
+ "default-1q": {
+  "requests": 300,
+  "median_ms": 39.8,
+  "p95_ms": 41.8,
+  "p99_ms": 43.6,
+  "min_ms": 38.0,
+  "input_tokens_median": 229.0
+ },
+ "default-2q": {
+  "requests": 300,
+  "median_ms": 77.3,
+  "p95_ms": 80.3,
+  "p99_ms": 82.5,
+  "min_ms": 74.3,
+  "input_tokens_median": 413.0
+ },
+ "default-3q": {
+  "requests": 300,
+  "median_ms": 84.7,
+  "p95_ms": 89.6,
+  "p99_ms": 91.0,
+  "min_ms": 81.5,
+  "input_tokens_median": 583.0
+ },
+ "throughput-1q": {
+  "requests": 300,
+  "median_ms": 40.4,
+  "p95_ms": 43.0,
+  "p99_ms": 44.8,
+  "min_ms": 39.8,
+  "input_tokens_median": 229.0
+ },
+ "throughput-2q": {
+  "requests": 300,
+  "median_ms": 53.8,
+  "p95_ms": 55.1,
+  "p99_ms": 57.2,
+  "min_ms": 51.3,
+  "input_tokens_median": 325.0
+ },
+ "throughput-3q": {
+  "requests": 300,
+  "median_ms": 58.6,
+  "p95_ms": 60.1,
+  "p99_ms": 61.7,
+  "min_ms": 56.3,
+  "input_tokens_median": 407.0
+ }
+}

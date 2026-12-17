@@ -1,0 +1,56 @@
+13:38:07 nvfp4 default-c1: gpu util before: 0 0 0 0 0 
+{"layout": "default", "concurrency": 1, "tickets": 1000, "wall_s": 84.026, "tickets_per_s": 11.9, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+13:39:33 nvfp4 default-c1: gpu util after:  92 92 92 0 0 
+13:39:35 nvfp4 default-c1-repeat: gpu util before: 0 0 0 0 0 
+{"layout": "default", "concurrency": 1, "tickets": 1000, "wall_s": 83.785, "tickets_per_s": 11.94, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+13:41:01 nvfp4 default-c1-repeat: gpu util after:  90 0 0 0 0 
+13:41:02 nvfp4 throughput-c1: gpu util before: 0 0 0 0 0 
+{"layout": "throughput", "concurrency": 1, "tickets": 1000, "wall_s": 57.543, "tickets_per_s": 17.38, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+13:42:02 nvfp4 throughput-c1: gpu util after:  94 64 64 64 0 
+13:42:04 nvfp4 default-c32: gpu util before: 0 0 0 0 0 
+{"layout": "default", "concurrency": 32, "tickets": 1000, "wall_s": 64.402, "tickets_per_s": 15.53, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+13:43:10 nvfp4 default-c32: gpu util after:  96 45 45 45 0 
+13:43:12 nvfp4 containers: nd-vllm comfyui testy-modeli ollama open-webui 
+13:44:54 bf16 default-c1: gpu util before: 0 0 0 0 0 
+{"layout": "default", "concurrency": 1, "tickets": 1000, "wall_s": 219.509, "tickets_per_s": 4.56, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+13:48:37 bf16 default-c1: gpu util after:  92 0 0 0 0 
+13:48:39 bf16 default-c1-repeat: gpu util before: 0 0 0 0 0 
+{"layout": "default", "concurrency": 1, "tickets": 1000, "wall_s": 220.433, "tickets_per_s": 4.54, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+13:52:22 bf16 default-c1-repeat: gpu util after:  96 96 0 0 0 
+13:52:23 bf16 throughput-c1: gpu util before: 0 0 0 0 0 
+{"layout": "throughput", "concurrency": 1, "tickets": 1000, "wall_s": 133.262, "tickets_per_s": 7.5, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+13:54:39 bf16 throughput-c1: gpu util after:  96 0 0 0 0 
+13:54:41 bf16 default-c32: gpu util before: 0 0 0 0 0 
+{"layout": "default", "concurrency": 32, "tickets": 1000, "wall_s": 115.14, "tickets_per_s": 8.69, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+13:56:39 bf16 default-c32: gpu util after:  96 96 96 0 0 
+13:56:40 bf16 containers: nd-vllm comfyui testy-modeli ollama open-webui 
+13:58:34 bf16 wording bare util 0
+14:00:26 bf16 wording neutral util 96
+14:09:21 nvfp4 wording bare util 0
+14:10:16 nvfp4 wording neutral util 96
+14:13:08 bf16 main wording neutral-priority util 0
+{"layout": "default", "wording": "neutral-priority", "concurrency": 32, "tickets": 1000, "wall_s": 117.664, "tickets_per_s": 8.5, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+14:15:08 bf16 main wording neutral-category util 96
+{"layout": "default", "wording": "neutral-category", "concurrency": 32, "tickets": 1000, "wall_s": 118.019, "tickets_per_s": 8.47, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+14:17:07 bf16 holdout wording default util 96
+{"layout": "default", "wording": "default", "concurrency": 4, "tickets": 60, "wall_s": 8.229, "tickets_per_s": 7.29, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+14:17:16 bf16 holdout wording bare util 96
+{"layout": "default", "wording": "bare", "concurrency": 4, "tickets": 60, "wall_s": 7.59, "tickets_per_s": 7.9, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+14:17:24 bf16 holdout wording neutral util 96
+{"layout": "default", "wording": "neutral", "concurrency": 4, "tickets": 60, "wall_s": 7.924, "tickets_per_s": 7.57, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+14:17:32 bf16 holdout wording neutral-priority util 96
+{"layout": "default", "wording": "neutral-priority", "concurrency": 4, "tickets": 60, "wall_s": 8.174, "tickets_per_s": 7.34, "model": "NVIDIA-Nemotron-3.5-Decision-8B-BF16"}
+14:25:32 nvfp4 main wording neutral-priority util 0
+{"layout": "default", "wording": "neutral-priority", "concurrency": 32, "tickets": 1000, "wall_s": 59.149, "tickets_per_s": 16.91, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+14:26:32 nvfp4 main wording neutral-category util 96
+{"layout": "default", "wording": "neutral-category", "concurrency": 32, "tickets": 1000, "wall_s": 58.768, "tickets_per_s": 17.02, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+14:27:31 nvfp4 holdout wording default util 96
+{"layout": "default", "wording": "default", "concurrency": 4, "tickets": 60, "wall_s": 2.913, "tickets_per_s": 20.6, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+14:27:34 nvfp4 holdout wording bare util 94
+{"layout": "default", "wording": "bare", "concurrency": 4, "tickets": 60, "wall_s": 2.825, "tickets_per_s": 21.24, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+14:27:37 nvfp4 holdout wording neutral util 96
+{"layout": "default", "wording": "neutral", "concurrency": 4, "tickets": 60, "wall_s": 3.125, "tickets_per_s": 19.2, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+14:27:41 nvfp4 holdout wording neutral-priority util 94
+{"layout": "default", "wording": "neutral-priority", "concurrency": 4, "tickets": 60, "wall_s": 3.181, "tickets_per_s": 18.86, "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"}
+14:28:07 latency probe start util 0
+14:34:00 latency probe nvfp4 util 0
